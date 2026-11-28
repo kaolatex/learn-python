@@ -1,2 +1,17 @@
 # learn-python
-Python programming exercises, data structures, and problem-solving labs completed during the BUU MOOC &amp; Informatics PRE BUU 2026 preparation.
+
+พื้นที่เก็บโค้ดฝึกเขียนภาษา Python จากคอร์สเรียนออนไลน์ BUU MOOC ของมหาวิทยาลัยบูรพา 
+
+เพื่อปูพื้นฐานด้านการเขียนโปรแกรมและการคิดแก้ปัญหา เตรียมความพร้อมสำหรับเข้าศึกษาต่อระดับปริญญาตรีใน **คณะวิทยาการสารสนเทศ มหาวิทยาลัยบูรพา** รวมถึงใช้เป็นจุดเริ่มต้นในการพัฒนาโปรเจกต์ด้านซอฟต์แวร์และ AI ของผมในอนาคต อย่างโปรเจกต์ **Raphael AI** และโปรเจกต์อื่นๆ ที่วางแผนไว้ครับ
+
+### โฟลเดอร์ใน Repo นี้
+- `chapter01-basics` : พื้นฐานตัวแปรและการคำนวณ
+- `chapter03-decision` : เงื่อนไขและการตัดสินใจ (if / elif / else)
+- `chapter04-loops` : การวนซ้ำ (for / while)
+- `chapter05-list-tuple` : การจัดการข้อมูลแบบ List และ Tuple
+- `chapter06-dictionary` : การจัดการข้อมูลแบบ Dictionary
+- `chapter06-set` : การจัดการข้อมูลแบบ Set
+- `chapter07-functions` : การเขียนฟังก์ชัน, map, filter และ lambda
+
+---
+By [@kaolatex](https://github.com/kaolatex)
