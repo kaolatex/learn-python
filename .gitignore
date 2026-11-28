@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# IDE and local config
+.vscode/
+.idea/
+.agent/
+.antigravity/
+.cursor/
+AGENT.md
+CLAUDE.md
+
